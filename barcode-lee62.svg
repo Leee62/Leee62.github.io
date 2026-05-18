@@ -1,0 +1,114 @@
+<svg id="barcode" viewBox="0 0 460 24" xmlns="http://www.w3.org/2000/svg" version="1.1" preserveAspectRatio="none" style="display: inline;"><g transform="translate(2, 2)" style="fill:currentColor;">
+  <!-- Column 1 (x=0, w=8) - 3 layers -->
+  <rect x="0" y="0" width="8" height="5"></rect>
+  <rect x="0" y="7.5" width="8" height="5"></rect>
+  <rect x="0" y="15" width="8" height="5"></rect>
+  
+  <!-- Column 2 (x=16, w=4) - 2 layers (Top + Bottom) -->
+  <rect x="16" y="0" width="4" height="5"></rect>
+  <rect x="16" y="15" width="4" height="5"></rect>
+  
+  <!-- Column 3 (x=32, w=4) - 3 layers -->
+  <rect x="32" y="0" width="4" height="5"></rect>
+  <rect x="32" y="7.5" width="4" height="5"></rect>
+  <rect x="32" y="15" width="4" height="5"></rect>
+  
+  <!-- Column 4 (x=56, w=4) - 2 layers (Top + Bottom) -->
+  <rect x="56" y="0" width="4" height="5"></rect>
+  <rect x="56" y="15" width="4" height="5"></rect>
+  
+  <!-- Column 5 (x=76, w=8) - 3 layers -->
+  <rect x="76" y="0" width="8" height="5"></rect>
+  <rect x="76" y="7.5" width="8" height="5"></rect>
+  <rect x="76" y="15" width="8" height="5"></rect>
+  
+  <!-- Column 6 (x=92, w=12) - 2 layers (Top + Bottom) -->
+  <rect x="92" y="0" width="12" height="5"></rect>
+  <rect x="92" y="15" width="12" height="5"></rect>
+  
+  <!-- Column 7 (x=112, w=4) - 3 layers -->
+  <rect x="112" y="0" width="4" height="5"></rect>
+  <rect x="112" y="7.5" width="4" height="5"></rect>
+  <rect x="112" y="15" width="4" height="5"></rect>
+  
+  <!-- Column 8 (x=124, w=8) - 2 layers (Top + Bottom) -->
+  <rect x="124" y="0" width="8" height="5"></rect>
+  <rect x="124" y="15" width="8" height="5"></rect>
+  
+  <!-- Column 9 (x=144, w=4) - 3 layers -->
+  <rect x="144" y="0" width="4" height="5"></rect>
+  <rect x="144" y="7.5" width="4" height="5"></rect>
+  <rect x="144" y="15" width="4" height="5"></rect>
+  
+  <!-- Column 10 (x=168, w=4) - 2 layers (Top + Bottom) -->
+  <rect x="168" y="0" width="4" height="5"></rect>
+  <rect x="168" y="15" width="4" height="5"></rect>
+  
+  <!-- Column 11 (x=180, w=8) - 3 layers -->
+  <rect x="180" y="0" width="8" height="5"></rect>
+  <rect x="180" y="7.5" width="8" height="5"></rect>
+  <rect x="180" y="15" width="8" height="5"></rect>
+  
+  <!-- Column 12 (x=200, w=4) - 2 layers (Top + Bottom) -->
+  <rect x="200" y="0" width="4" height="5"></rect>
+  <rect x="200" y="15" width="4" height="5"></rect>
+  
+  <!-- Column 13 (x=224, w=8) - 3 layers -->
+  <rect x="224" y="0" width="8" height="5"></rect>
+  <rect x="224" y="7.5" width="8" height="5"></rect>
+  <rect x="224" y="15" width="8" height="5"></rect>
+  
+  <!-- Column 14 (x=244, w=12) - 2 layers (Top + Bottom) -->
+  <rect x="244" y="0" width="12" height="5"></rect>
+  <rect x="244" y="15" width="12" height="5"></rect>
+  
+  <!-- Column 15 (x=264, w=4) - 3 layers -->
+  <rect x="264" y="0" width="4" height="5"></rect>
+  <rect x="264" y="7.5" width="4" height="5"></rect>
+  <rect x="264" y="15" width="4" height="5"></rect>
+  
+  <!-- Column 16 (x=280, w=8) - 2 layers (Top + Bottom) -->
+  <rect x="280" y="0" width="8" height="5"></rect>
+  <rect x="280" y="15" width="8" height="5"></rect>
+  
+  <!-- Column 17 (x=300, w=12) - 3 layers -->
+  <rect x="300" y="0" width="12" height="5"></rect>
+  <rect x="300" y="7.5" width="12" height="5"></rect>
+  <rect x="300" y="15" width="12" height="5"></rect>
+  
+  <!-- Column 18 (x=324, w=4) - 2 layers (Top + Bottom) -->
+  <rect x="324" y="0" width="4" height="5"></rect>
+  <rect x="324" y="15" width="4" height="5"></rect>
+  
+  <!-- Column 19 (x=336, w=8) - 3 layers -->
+  <rect x="336" y="0" width="8" height="5"></rect>
+  <rect x="336" y="7.5" width="8" height="5"></rect>
+  <rect x="336" y="15" width="8" height="5"></rect>
+  
+  <!-- Column 20 (x=352, w=12) - 2 layers (Top + Bottom) -->
+  <rect x="352" y="0" width="12" height="5"></rect>
+  <rect x="352" y="15" width="12" height="5"></rect>
+  
+  <!-- Column 21 (x=372, w=12) - 3 layers -->
+  <rect x="372" y="0" width="12" height="5"></rect>
+  <rect x="372" y="7.5" width="12" height="5"></rect>
+  <rect x="372" y="15" width="12" height="5"></rect>
+  
+  <!-- Column 22 (x=392, w=8) - 2 layers (Top + Bottom) -->
+  <rect x="392" y="0" width="8" height="5"></rect>
+  <rect x="392" y="15" width="8" height="5"></rect>
+  
+  <!-- Column 23 (x=416, w=12) - 3 layers -->
+  <rect x="416" y="0" width="12" height="5"></rect>
+  <rect x="416" y="7.5" width="12" height="5"></rect>
+  <rect x="416" y="15" width="12" height="5"></rect>
+  
+  <!-- Column 24 (x=436, w=4) - 2 layers (Top + Bottom) -->
+  <rect x="436" y="0" width="4" height="5"></rect>
+  <rect x="436" y="15" width="4" height="5"></rect>
+  
+  <!-- Column 25 (x=448, w=8) - 3 layers -->
+  <rect x="448" y="0" width="8" height="5"></rect>
+  <rect x="448" y="7.5" width="8" height="5"></rect>
+  <rect x="448" y="15" width="8" height="5"></rect>
+</g></svg>

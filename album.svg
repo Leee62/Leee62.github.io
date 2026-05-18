@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="2.5 2.5 44 44" shape-rendering="crispEdges">
+  <defs>
+    <linearGradient id="brandGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C6FF00"/>
+      <stop offset="100%" stop-color="#7C9A00"/>
+    </linearGradient>
+    
+    <!-- High-frequency diagonal Moiré pattern. Contrasts with the orthagonal QR blocks to induce visual vibration -->
+    <pattern id="moire" patternUnits="userSpaceOnUse" width="0.4" height="0.4" patternTransform="rotate(45)">
+      <rect width="0.4" height="0.2" fill="#000000" opacity="0.65"/>
+    </pattern>
+
+    <path id="qr-path" d="M4 4.5h7m7 0h1m1 0h1m1 0h3m1 0h1m1 0h1m3 0h1m1 0h1m3 0h7M4 5.5h1m5 0h1m2 0h1m3 0h4m1 0h2m2 0h3m4 0h1m1 0h2m1 0h1m5 0h1M4 6.5h1m1 0h3m1 0h1m1 0h6m1 0h2m3 0h1m5 0h1m1 0h4m2 0h1m1 0h3m1 0h1M4 7.5h1m1 0h3m1 0h1m1 0h1m1 0h1m3 0h2m2 0h1m2 0h2m1 0h1m2 0h1m1 0h1m4 0h1m1 0h3m1 0h1M4 8.5h1m1 0h3m1 0h1m1 0h2m1 0h1m1 0h3m1 0h1m1 0h3m3 0h5m1 0h1m2 0h1m1 0h3m1 0h1M4 9.5h1m5 0h1m1 0h2m1 0h1m1 0h1m1 0h2m8 0h4m5 0h1m5 0h1M4 10.5h7m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7M12 11.5h1m1 0h3m1 0h3m1 0h1m1 0h4m3 0h1M4 12.5h1m1 0h5m3 0h1m1 0h2m1 0h1m1 0h1m4 0h1m1 0h2m3 0h1m4 0h5M5 13.5h1m3 0h1m2 0h3m1 0h2m1 0h2m1 0h4m1 0h1m2 0h1m2 0h1m1 0h2m5 0h1M4 14.5h3m1 0h1m1 0h4m1 0h2m1 0h1m2 0h1m6 0h2m1 0h4m1 0h1m2 0h1m4 0h1M4 15.5h1m1 0h4m3 0h3m1 0h1m2 0h1m4 0h3m2 0h1m2 0h1m1 0h4m1 0h2m1 0h2M4 16.5h1m2 0h1m2 0h1m3 0h1m1 0h1m4 0h2m4 0h1m1 0h1m1 0h1m2 0h2m1 0h2m2 0h2M4 17.5h1m2 0h3m2 0h1m1 0h4m1 0h2m3 0h2m2 0h1m2 0h2m4 0h1m1 0h2m1 0h3M5 18.5h1m4 0h1m1 0h1m1 0h1m1 0h4m1 0h1m1 0h1m2 0h1m2 0h2m2 0h1m2 0h2m1 0h1m1 0h1M4 19.5h1m1 0h4m1 0h1m2 0h3m1 0h1m2 0h4m1 0h1m1 0h1m3 0h1m3 0h1m1 0h2m1 0h1M6 20.5h1m2 0h4m2 0h1m2 0h6m1 0h1m6 0h3m2 0h1m1 0h1m1 0h2M4 21.5h2m1 0h1m1 0h1m1 0h1m1 0h1m1 0h2m1 0h6m1 0h2m1 0h4m3 0h2m1 0h4m1 0h2M4 22.5h2m1 0h1m1 0h2m2 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h1m1 0h7m2 0h3m1 0h1m1 0h1M6 23.5h1m1 0h2m5 0h1m1 0h1m2 0h8m1 0h1m2 0h3m1 0h1m3 0h1m1 0h2M6 24.5h1m3 0h3m3 0h3m6 0h1m4 0h2m1 0h2m1 0h1m2 0h4m1 0h1M4 25.5h6m3 0h1m2 0h1m1 0h1m3 0h2m2 0h3m3 0h1m4 0h4m2 0h2M4 26.5h1m1 0h3m1 0h1m1 0h4m1 0h1m1 0h1m2 0h1m1 0h1m1 0h1m1 0h1m2 0h2m3 0h1m4 0h2M4 27.5h2m3 0h1m3 0h6m1 0h1m2 0h1m1 0h3m2 0h3m3 0h2m1 0h3m1 0h2M6 28.5h1m3 0h1m1 0h1m2 0h1m1 0h2m1 0h2m2 0h1m1 0h1m1 0h2m1 0h1m1 0h1m1 0h1m2 0h3m2 0h1M6 29.5h1m1 0h2m2 0h1m2 0h2m3 0h1m2 0h3m1 0h2m1 0h1m1 0h1m2 0h1m1 0h2m1 0h2m1 0h2M5 30.5h1m1 0h1m2 0h2m2 0h1m2 0h5m2 0h1m4 0h1m1 0h3m2 0h1m2 0h1m3 0h1M4 31.5h1m11 0h1m1 0h1m1 0h1m1 0h3m1 0h3m2 0h1m1 0h1m1 0h4m1 0h2m1 0h1M4 32.5h7m4 0h3m5 0h4m1 0h3m2 0h1m1 0h1m2 0h2m1 0h2M4 33.5h1m2 0h1m1 0h1m1 0h1m1 0h1m1 0h3m4 0h1m2 0h2m4 0h1m2 0h1m2 0h1m2 0h1m3 0h1M4 34.5h1m1 0h2m2 0h1m1 0h2m4 0h1m5 0h8m1 0h1m1 0h4m1 0h3M4 35.5h1m2 0h1m5 0h3m1 0h4m4 0h3m2 0h2m2 0h1m1 0h6m1 0h1M4 36.5h1m1 0h5m1 0h1m4 0h2m3 0h1m2 0h3m2 0h2m2 0h1m1 0h7M12 37.5h1m1 0h1m1 0h2m4 0h2m2 0h3m2 0h1m4 0h1m3 0h2m1 0h2M4 38.5h7m5 0h1m1 0h1m1 0h1m1 0h1m3 0h1m4 0h4m1 0h1m1 0h1m1 0h2M4 39.5h1m5 0h1m1 0h1m1 0h1m3 0h2m4 0h1m5 0h4m1 0h2m3 0h1m1 0h1M4 40.5h1m1 0h3m1 0h1m1 0h1m1 0h1m4 0h2m1 0h1m1 0h3m4 0h2m2 0h6m2 0h2M4 41.5h1m1 0h3m1 0h1m1 0h1m11 0h1m5 0h2m4 0h2m1 0h1m1 0h1m1 0h2M4 42.5h1m1 0h3m1 0h1m1 0h1m1 0h1m3 0h2m2 0h1m1 0h3m2 0h3m1 0h3m1 0h7M4 43.5h1m5 0h1m5 0h1m2 0h2m1 0h1m1 0h4m7 0h2m3 0h1m1 0h2M4 44.5h7m1 0h4m1 0h5m7 0h1m1 0h1m1 0h1m3 0h1m1 0h2"/>
+  </defs>
+  
+  <path fill="transparent" d="M0 0h49v49H0z"/>
+  
+  <!-- Optical Illusion 1: Chromostereopsis -->
+  <!-- Pure Red and Pure Blue at opposite edges with a specific offset forces the eye to constantly refocus between depths -->
+  <use href="#qr-path" transform="translate(-0.35, 0)" stroke="#FF0000" opacity="0.8"/>
+  <use href="#qr-path" transform="translate(0.35, 0)" stroke="#0000FF" opacity="0.8"/>
+  
+  <!-- Main QR Line -->
+  <!-- The primary brand color anchors the actual data for scanners -->
+  <use href="#qr-path" stroke="url(#brandGrad)"/>
+  
+  <!-- Optical Illusion 2: Moiré Interference -->
+  <!-- An extremely fine, diagonal high-contrast grid overlays the orthogonal QR data. 
+       When your eyes move even slightly, the anti-aliasing of the pixels shifts, creating a "buzzing" or "jittering" effect -->
+  <rect width="49" height="49" fill="url(#moire)" pointer-events="none"/>
+</svg>
